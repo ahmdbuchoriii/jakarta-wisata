@@ -129,8 +129,8 @@
                     </span>
                 </div>
 
-                <div class="border border-line overflow-hidden">
-                    <table class="w-full text-left text-xs sm:text-sm">
+                <div class="border border-line overflow-x-auto">
+                    <table class="w-full text-left text-xs sm:text-sm min-w-[440px]">
                         <thead class="bg-surface text-mid font-bold uppercase text-[11px] border-b border-line">
                             <tr>
                                 <th class="p-3.5 sm:px-4">Jenis Tiket</th>

@@ -88,8 +88,8 @@
             {{-- Rincian Tiket --}}
             <div>
                 <h2 class="text-xs font-bold uppercase tracking-widest text-dark mb-4">Rincian Tiket Dipesan</h2>
-                <div class="border border-line overflow-hidden">
-                    <table class="w-full text-left text-xs sm:text-sm">
+                <div class="border border-line overflow-x-auto">
+                    <table class="w-full text-left text-xs sm:text-sm min-w-[440px]">
                         <thead class="bg-surface text-mid font-bold uppercase text-[11px] border-b border-line">
                             <tr>
                                 <th class="p-3.5 sm:px-4">Jenis Tiket</th>
